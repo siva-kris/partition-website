@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        display: flex;
+        background-color: #f5f6fa;
+        color: #333;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        width: 230px;
+        height: 100vh;
+        background-color: #202020;
+        color: #fff;
+        padding: 5px;
+        position: fixed;
+        top: 0;
+        left: 0;
+      }
+
+      .sidebar h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        font-weight: 600;
+      }
+
+      .sidebar nav ul {
+        list-style: none;
+      }
+
+      .sidebar nav ul li {
+        margin: 10px 0;
+      }
+
+      .sidebar nav ul li a {
+        display: block;
+        text-decoration: none;
+        color: #ddd;
+        padding: 12px 18px;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+      }
+
+      .sidebar nav ul li a:hover {
+        background-color: #3b3b52;
+        color: #fff;
+      }
+
+      .sidebar nav ul li a.active {
+        background-color: #4b4b6a;
+        color: #fff;
+      }
+
+      /* Main content */
+      .main-content {
+        margin-left: 250px;
+        width: calc(100% - 250px);
+        padding: 20px;
+      }
+
+      /* Header */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #fff;
+        padding: 15px 25px;
+        border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      .setbox {
+        background-color: #fff;
+        width: 100%;
+        height: 100px;
+        gap: 20px;
+        margin: 10px;
+        padding: 20px;
+      }
+      .box-1 {
+        background-color: #fff;
+        width: 100%;
+        padding: 15px;
+        border-radius: 6px;
+        margin: 5px;
+      }
+
+      .plot {
+        margin-bottom: 10px;
+        font-weight: 600;
+      }
+
+      .setspan {
+        margin-bottom: 8px;
+      }
+
+      .setspan .col {
+        padding: 5px 0;
+        text-align: center;
+      }
+
+      .setspan span {
+        background: #afafaf;
+        padding: 4px 8px;
+        border-radius: 4px;
+        color: #ffffff;
+        font-weight: 400;
+        display: inline-block;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Partition</h2>
+      <nav>
+        <ul>
+          <li><a href="./index.html">Dashboard</a></li>
+          <li><a href="./managing.html">Managing Rooms</a></li>
+          <li><a href="./Rooms.html" class="active">Rooms</a></li>
+          <li><a href="./payment.html">Payment Details</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <header>
+        <h1>Room</h1>
+      </header>
+
+      <div class="row mb-3 container">
+        <div class="col setbox">
+          <label for="gender" class="form-label">ROOM TYPES</label>
+          <select id="gender" class="form-select">
+            <option selected disabled>All</option>
+            <option>B1</option>
+            <option>B2</option>
+          </select>
+        </div>
+        <div class="col setbox">
+          <label for="gender" class="form-label">FLOORS</label>
+          <select id="gender" class="form-select">
+            <option selected disabled>ALL</option>
+            <option>01</option>
+            <option>02</option>
+            <option>03</option>
+          </select>
+        </div>
+        <div class="col setbox">
+          <label for="gender" class="form-label">APARTMENT</label>
+          <select id="gender" class="form-select">
+            <option selected disabled>ALL</option>
+            <option>Apartment-1</option>
+            <option>Apartment-2</option>
+            <option>Apartment-3</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col box-1">
+          <div class="row plot">
+            <div class="col">APARTMENT-1</div>
+            <div class="col">Floor:01</div>
+            <div class="col">B1</div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+        </div>
+        <div class="col box-1">
+          <div class="row plot">
+            <div class="col">APARTMENT-1</div>
+            <div class="col">Floor:01</div>
+            <div class="col">B2</div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col box-1">
+          <div class="row plot">
+            <div class="col">APARTMENT-2</div>
+            <div class="col">Floor:02</div>
+            <div class="col">B1</div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+        </div>
+        <div class="col box-1">
+          <div class="row plot">
+            <div class="col">APARTMENT-2</div>
+            <div class="col">Floor:02</div>
+            <div class="col">B2</div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+          <div class="row setspan">
+            <div class="col"><span>001</span></div>
+            <div class="col"><span>002</span></div>
+            <div class="col"><span>003</span></div>
+            <div class="col"><span>004</span></div>
+            <div class="col"><span>005</span></div>
+            <div class="col"><span>006</span></div>
+            <div class="col"><span>007</span></div>
+            <div class="col"><span>008</span></div>
+            <div class="col"><span>009</span></div>
+            <div class="col"><span>010</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
